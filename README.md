@@ -1,6 +1,10 @@
 # Digital Credit Field Guide
 
+[![CI](https://github.com/JuanTorchia/digital-credit-field-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/JuanTorchia/digital-credit-field-guide/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 An original, source-led editorial package for Apyx’s “Why Digital Credit Matters” Superteam Earn bounty. The primary deliverable is a ten-post X thread published from @Juanchi_AR; this site is its evidence layer.
+
+**Result:** every public claim is backed by a versioned source ledger, deterministic cards, and validation tests. See the [evidence examples](examples/README.md).
 
 ## One-command setup
 

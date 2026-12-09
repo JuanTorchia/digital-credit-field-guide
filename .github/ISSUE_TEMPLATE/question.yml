@@ -1,6 +1,6 @@
 name: Question
 description: Ask about setup, results, or methodology.
-title: "[Question]: "
+title: '[Question]: '
 labels: [question, needs-triage]
 body:
   - type: textarea

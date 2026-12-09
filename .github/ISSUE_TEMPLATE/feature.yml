@@ -1,6 +1,6 @@
 name: Improvement proposal
 description: Propose a bounded improvement without implementing it first.
-title: "[Proposal]: "
+title: '[Proposal]: '
 labels: [enhancement, needs-triage]
 body:
   - type: textarea
